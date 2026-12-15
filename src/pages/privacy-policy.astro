@@ -9,7 +9,7 @@ import Footer from '../components/Footer.astro';
   <head>
     <BaseHead
       title="Privacy Policy — Zengarden"
-      description="Zengarden's Privacy Policy explains what information we collect, how we use it, and the rights you have over your data."
+      description="Zengarden's Privacy Policy explains what data we collect from students, teachers, counsellors and schools, how we use it, who we share it with, and how we protect it."
     />
   </head>
   <body>
@@ -19,158 +19,269 @@ import Footer from '../components/Footer.astro';
       <div class="pp-container">
 
         <h1 class="pp-title">Zengarden Privacy Policy</h1>
-        <p class="pp-date">Last Updated: 17 April 2026</p>
+        <p class="pp-date">
+          Effective date: October 2026 &nbsp;·&nbsp; Last updated: October 27, 2026 &nbsp;·&nbsp; Version: 1.0
+        </p>
 
         <div class="pp-body">
 
-          <p>Zengarden is committed to protecting your privacy while maintaining full transparency about how your data is handled. This Privacy Policy explains what information we collect, why we collect it, how we use it, and the rights you have over your data. We may use the terms emotional health and mental health interchangeably for branding purposes. By using Zengarden, you agree to the terms outlined in this policy.</p>
+          <div class="pp-note">
+            <p><strong>Who we are:</strong> Zengarden ("we", "our"), operated by Aditya Saxena and Pranav Bhandawat, is a student mental wellness platform for CBSE-affiliated schools in India. Our platform connects students with qualified counsellors, career counsellors, and psychologists, and provides schools with structured, documented wellbeing infrastructure. This policy explains what data we collect, how we use it, who we share it with, and how we protect it.</p>
+          </div>
 
-          <h2>1. Information We Collect</h2>
-
-          <h3>1.1 Basic Data</h3>
+          <h2>1. Who This Policy Applies To</h2>
+          <p>This policy applies to all users of the Zengarden platform, including:</p>
           <ul>
-            <li>Name</li>
-            <li>Age</li>
-            <li>Gender</li>
-            <li>Contact Information (e.g., email address)</li>
+            <li><strong>Students</strong> — enrolled in partner schools and using the student interface</li>
+            <li><strong>Teachers</strong> — staff of partner schools using the teacher interface</li>
+            <li><strong>Counsellors and psychologists</strong> — professionals providing services through the platform</li>
+            <li><strong>School administrators</strong> — using the admin interface</li>
           </ul>
-          <p><strong>Purpose:</strong> To create and manage your account and communicate with you.</p>
+          <p>Since our platform serves students who may be minors (under the age of 18), we take the protection of their data with the highest level of seriousness.</p>
 
-          <h3>1.2 Mental Health &amp; Personal Data</h3>
+          <h2>2. What Data We Collect</h2>
+          <p>We collect only the data necessary to provide our services. The following table outlines what we collect and why:</p>
+          <div class="pp-table-wrap">
+            <table class="pp-table">
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th>Data collected</th>
+                  <th>Purpose</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Student Identity</td>
+                  <td>Name, school email address, school name, class, gender</td>
+                  <td>Account creation and identification within the platform</td>
+                </tr>
+                <tr>
+                  <td>Wellbeing Preferences</td>
+                  <td>Confidentiality settings, notification preferences</td>
+                  <td>Personalising the student experience</td>
+                </tr>
+                <tr>
+                  <td>Assessment Responses</td>
+                  <td>Responses to 16PF, career, and study-related assessments</td>
+                  <td>Generating wellness insights and counsellor briefings</td>
+                </tr>
+                <tr>
+                  <td>Session Data</td>
+                  <td>Session bookings, timestamps, counsellor notes, referral records, safeguarding reports</td>
+                  <td>Case management, continuity of care, compliance documentation</td>
+                </tr>
+                <tr>
+                  <td>In-App Messages</td>
+                  <td>Messages exchanged between students and counsellors within the platform</td>
+                  <td>Enabling secure, documented communication</td>
+                </tr>
+                <tr>
+                  <td>Emergency Contact</td>
+                  <td>Phone number of the student's most trusted person (parent or guardian), added voluntarily by the student during onboarding. Students who are not comfortable providing this may choose to skip it, in which case no emergency contact data is collected.</td>
+                  <td>Enabling crisis outreach when a student's safety is at risk</td>
+                </tr>
+                <tr>
+                  <td>Uploaded Notes</td>
+                  <td>Photographs of handwritten counsellor notes uploaded to the platform</td>
+                  <td>Storing session documentation digitally</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="pp-note">
+            <p><strong>What we do not collect:</strong> We do not collect date of birth, home addresses, government ID numbers, payment information, or location data.</p>
+          </div>
+
+          <p><strong>A note on gender:</strong> Gender is collected during onboarding and used solely for counselling purposes and, by extension, for personalising the student experience. This data is never shared with or used for any purpose outside the platform.</p>
+
+          <h2>3. How We Use the Data</h2>
           <ul>
-            <li>Therapy goals</li>
-            <li>Mental health history</li>
-            <li>Current challenges</li>
-            <li>General life context</li>
+            <li>To provide counselling session booking, case management, and wellbeing check-in services</li>
+            <li>To generate wellness insights for counsellors prior to sessions</li>
+            <li>To enable teachers to refer students to the counselling team through structured, documented pathways</li>
+            <li>To provide school administrators with compliance documentation and aggregate usage statistics</li>
+            <li>To send automated responses and emergency service information after working hours</li>
+            <li>To improve the platform based on aggregated, anonymised usage patterns</li>
           </ul>
-          <p><strong>Purpose:</strong> To generate structured insights, reports, and personalized recommendations.</p>
+          <p>We do not use student data for advertising, profiling for commercial purposes, or any purpose beyond delivering our platform services.</p>
 
-          <h2>2. How We Collect Information</h2>
+          <h2>4. Who Can See What</h2>
+          <p>Zengarden operates a strict privacy architecture that limits data visibility based on role:</p>
+          <div class="pp-table-wrap">
+            <table class="pp-table">
+              <thead>
+                <tr>
+                  <th>Role</th>
+                  <th>What they can see</th>
+                  <th>What they cannot see</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Student</td>
+                  <td>Their own data, session history, messages</td>
+                  <td>Any other student's data</td>
+                </tr>
+                <tr>
+                  <td>Teacher</td>
+                  <td>Student count per classroom, referral status updates</td>
+                  <td>Clinical notes, assessment responses, distress flags, and session content, unless the assigned counsellor explicitly chooses to share a note with the teacher</td>
+                </tr>
+                <tr>
+                  <td>Counsellor</td>
+                  <td>Their assigned students' full profiles, assessment results, session notes, referrals</td>
+                  <td>Students assigned to other counsellors</td>
+                </tr>
+                <tr>
+                  <td>School Admin</td>
+                  <td>Aggregate wellness statistics, compliance reports, referral logs, incident reports, and audit-ready CBSE compliance reports</td>
+                  <td>Individual clinical notes or session content</td>
+                </tr>
+                <tr>
+                  <td>Zengarden</td>
+                  <td>Platform-level aggregated data for service improvement</td>
+                  <td>Individual session content is not accessed by Zengarden staff except when required for safeguarding or legal compliance</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h2>5. Third Parties We Share Data With</h2>
+          <p>We share data with a limited number of third-party service providers strictly for the purpose of operating the platform:</p>
+          <div class="pp-table-wrap">
+            <table class="pp-table">
+              <thead>
+                <tr>
+                  <th>Third party</th>
+                  <th>Purpose</th>
+                  <th>Data shared</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>MongoDB Atlas</td>
+                  <td>Database hosting</td>
+                  <td>All platform data stored in encrypted form in the Mumbai (ap-south-1) region, ensuring data remains within India.</td>
+                </tr>
+                <tr>
+                  <td>Vercel</td>
+                  <td>Application hosting</td>
+                  <td>Application code and static assets. No student personal data stored on Vercel.</td>
+                </tr>
+                <tr>
+                  <td>OpenAI</td>
+                  <td>AI-powered features within the platform</td>
+                  <td>Limited data inputs as required by specific features. No personally identifiable student data is sent to OpenAI without anonymisation.</td>
+                </tr>
+                <tr>
+                  <td>Calendly</td>
+                  <td>Session booking coordination</td>
+                  <td>Student name and email address for booking purposes only</td>
+                </tr>
+                <tr>
+                  <td>Email Service Provider</td>
+                  <td>Transactional emails (account setup, notifications)</td>
+                  <td>Name and email address</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>We do not sell, rent, or trade student data to any third party under any circumstances. We do not use student data for advertising purposes.</p>
+
+          <h2>6. Cookies and Tracking</h2>
+          <p>Zengarden does not use cookies. Login sessions are managed using browser storage only. We do not use any third-party analytics, advertising trackers, or behavioural tracking tools on our platform.</p>
+
+          <h2>7. Consent</h2>
+          <p>Since our platform is used by students who may be minors, consent is currently obtained as follows:</p>
           <ul>
-            <li>During onboarding and account creation</li>
-            <li>Through your interaction with our AI systems</li>
-            <li>Through affiliated psychologists/mentors (only with your consent)</li>
+            <li>The partner school onboards students onto the platform under a Data Processing Agreement signed with Zengarden</li>
+            <li>Schools are required to send a parental consent circular to each student's family, which must be signed and returned before the student is granted access to the platform</li>
+            <li>The school retains signed consent records on behalf of Zengarden</li>
           </ul>
+          <div class="pp-note">
+            <p><strong>Coming soon:</strong> A parental consent flow built directly into the platform, allowing parents to review Zengarden's privacy notice and provide digital consent with a stored, timestamped record. This will be available within 2 days of a school's pilot commencement date.</p>
+          </div>
 
-          <h2>3. How We Use Your Data</h2>
-          <p>We use your data strictly for the following purposes:</p>
+          <h2>8. Data Retention and Deletion</h2>
+
+          <h3>Retention</h3>
+          <p>We retain student data for as long as the student is enrolled at a partner school and the school maintains an active subscription with Zengarden. Data is used only for the purposes described in this policy during the retention period.</p>
+
+          <h3>Deletion</h3>
+          <p>We are implementing a formal data deletion policy. Our proposed policy is:</p>
           <ul>
-            <li>To provide and improve Zengarden's services</li>
-            <li>To generate personalized reports and insights</li>
-            <li>To enhance user experience and platform functionality</li>
-            <li>To communicate important updates and support responses</li>
+            <li>Student data will be deleted within 30 days of the school notifying Zengarden of a student's exit from the school</li>
+            <li>All school data will be deleted within 30 days of a school ending its subscription with Zengarden</li>
+            <li>Individual deletion requests can be submitted at any time to <a href="mailto:admin@zengarden.co.in">admin@zengarden.co.in</a></li>
           </ul>
-          <p><strong>Anonymized Usage Metrics:</strong> We may maintain aggregated counts of platform usage activities, including but not limited to the number of sessions conducted and tests completed. This information is collected and processed in a fully anonymized and non-identifiable manner, and cannot be linked back to any individual user or their personal data. These metrics are used solely for internal analytics, respective educational institution's analytics, performance evaluation, and service improvement.</p>
-          <p>We do not sell your personal data to third parties.</p>
+          <div class="pp-note">
+            <p><strong>Please note:</strong> Our automated deletion system is currently being implemented. Until it is live, deletion requests are processed manually by our team. We are committed to honouring all deletion requests within 30 days of receipt.</p>
+          </div>
 
-          <h2>4. Legal Basis for Processing</h2>
-          <p>We process your data based on:</p>
+          <h2>9. Your Rights</h2>
+          <p>Students, parents, and schools have the following rights regarding personal data held by Zengarden:</p>
           <ul>
-            <li><strong>Consent:</strong> When you explicitly agree to provide data</li>
-            <li><strong>Legitimate Interest:</strong> To improve our services, provided your rights are not overridden</li>
-            <li><strong>Legal Obligation:</strong> When required by law</li>
+            <li><strong>Right to access</strong> — You may request a copy of the personal data we hold about you</li>
+            <li><strong>Right to correction</strong> — You may request correction of inaccurate data</li>
+            <li><strong>Right to deletion</strong> — You may request deletion of your personal data</li>
+            <li><strong>Right to withdraw consent</strong> — Schools or parents may withdraw consent for data processing, which will result in the student's account being deactivated</li>
+            <li><strong>Right to data portability</strong> — You may request a copy of your personal data in a commonly used, machine-readable format</li>
           </ul>
+          <p>To exercise any of these rights, please contact us at <a href="mailto:admin@zengarden.co.in">admin@zengarden.co.in</a>. We will respond to all requests within 30 days.</p>
 
-          <h2>5. Data Sharing</h2>
-          <p>Your data is shared only in the following cases:</p>
-
-          <h3>5.1 With your educational institution</h3>
+          <h2>10. Data Security</h2>
+          <p>We take the security of student data seriously. Our security measures include:</p>
           <ul>
-            <li>Basic Data: Shared when you opt into services</li>
-            <li>Sensitive Data: Shared only with explicit consent</li>
+            <li>All data is encrypted in transit using HTTPS/TLS</li>
+            <li>Database data is encrypted at rest on MongoDB Atlas</li>
+            <li>Access to student data is role-restricted. No staff member has access beyond what their role requires</li>
+            <li>Clinical notes and session content are never accessible to teaching staff</li>
+            <li>Platform access is authenticated via secure login credentials</li>
           </ul>
 
-          <h3>5.2 Legal Compliance</h3>
+          <h2>11. Safeguarding and Legal Disclosure</h2>
+          <p>Zengarden operates a strict confidentiality policy. However, confidentiality may be broken in the following circumstances:</p>
           <ul>
-            <li>When required by law or government authorities</li>
+            <li>When a student discloses intent to harm themselves or others</li>
+            <li>When required by law or by a court order</li>
+            <li>When necessary to protect the safety of a minor</li>
           </ul>
+          <p>In such cases, the relevant school authority will be informed and the student's emergency contact will be contacted through Zengarden's documented crisis escalation protocol. Zengarden strongly recommends the emergency contact to either be a parent or a guardian.</p>
 
-          <h3>5.3 Service Providers</h3>
+          <h2>12. Automated Wellness Results</h2>
+          <p>Automated wellness check-in results are shared with the student immediately upon completion. These results are not a clinical diagnosis, they are a starting point for self-awareness and, where relevant, for professional follow-up.</p>
+          <p>Where a school has engaged Zengarden's own counsellors and psychologists, a qualified professional subsequently reviews each automated result and adds their own clinical observations to validate, contextualise, or override the automated output. These observations are also made available to the student. No consequential decision about a student is made solely on the basis of an automated result.</p>
+
+          <h2>13. Data Breach Protocol</h2>
+          <p>In the event of a data breach affecting personal data held by Zengarden:</p>
           <ul>
-            <li>Trusted third-party providers (e.g., hosting, analytics)</li>
-            <li>Bound by strict confidentiality agreements</li>
+            <li>We will take immediate steps to contain and investigate the breach</li>
+            <li>Affected partner schools will be notified promptly and without undue delay</li>
+            <li>Affected individuals will be notified where required by applicable law</li>
+            <li>We will document the breach, its impact, and the remediation steps taken</li>
           </ul>
 
-          <h2>6. Data Security</h2>
-          <p>We implement industry-standard security measures, including:</p>
+          <h2>14. Limitation of Liability</h2>
+          <p>To the maximum extent permitted by applicable law:</p>
           <ul>
-            <li>Encryption of sensitive data</li>
-            <li>Access control mechanisms</li>
-            <li>Secure cloud infrastructure</li>
-          </ul>
-          <p>However, no system is completely secure. While we take reasonable steps to protect your data, we cannot guarantee absolute security.</p>
-
-          <h2>7. Data Retention</h2>
-          <ul>
-            <li>Data is retained only as long as necessary for service delivery and legal compliance</li>
-            <li>After this period, data is either deleted or anonymized</li>
+            <li>Zengarden shall not be liable for indirect, incidental, or consequential damages arising from the use of the platform</li>
+            <li>We are not responsible for data breaches or loss caused by factors beyond our reasonable control, including but not limited to hacking, user negligence, or third-party system failures</li>
+            <li>Users are responsible for maintaining the confidentiality of their own account credentials</li>
           </ul>
 
-          <h2>8. Your Rights</h2>
-          <p>You have the following rights:</p>
-          <ul>
-            <li>Access your data</li>
-            <li>Correct inaccurate data</li>
-            <li>Request deletion ("Right to be Forgotten")</li>
-            <li>Object to processing</li>
-            <li>Request data portability</li>
-          </ul>
-          <p>To exercise your rights, contact: <a href="mailto:admin@zengarden.co.in">admin@zengarden.co.in</a></p>
+          <h2>15. Changes to This Policy</h2>
+          <p>We may update this privacy policy as our platform evolves, as new features are added, or as legal requirements change. We will notify partner schools of any material changes by email at least 14 days before the changes take effect. The latest version will always be available on our website at <a href="https://zengarden.co.in">zengarden.co.in</a>.</p>
 
-          <h2>9. Account Control &amp; Deletion</h2>
-          <ul>
-            <li>You may delete your account at any time</li>
-            <li>Upon deletion, all associated personal data will be removed unless legally required otherwise</li>
-          </ul>
-
-          <h2>10. Cookies &amp; Tracking</h2>
-          <p>Zengarden does not use cookies or tracking technologies for user profiling.</p>
-
-          <h2>11. Third-Party Services</h2>
-          <p>Zengarden may integrate third-party tools. These services operate under their own privacy policies, and we encourage you to review them.</p>
-
-          <h2>12. International Data Transfers</h2>
-          <p>If you use services across regions, your data may be transferred internationally. We ensure such transfers comply with applicable data protection laws.</p>
-
-          <h2>13. Limitation of Liability</h2>
-          <p>To the maximum extent permitted by law:</p>
-          <ul>
-            <li>Zengarden shall not be liable for indirect, incidental, or consequential damages</li>
-            <li>We are not responsible for data breaches caused by factors beyond our reasonable control (e.g., hacking, user negligence)</li>
-            <li>Users are responsible for maintaining the confidentiality of their account credentials</li>
-          </ul>
-
-          <h2>14. Platform Use Disclaimer</h2>
-          <ul>
-            <li>Zengarden provides AI-generated insights and does not replace professional medical advice</li>
-            <li>Users are advised to consult qualified professionals for clinical decisions</li>
-          </ul>
-
-          <h2>15. Data Breach Protocol</h2>
-          <p>In the event of a data breach:</p>
-          <ul>
-            <li>We will take immediate steps to contain and investigate</li>
-            <li>Affected users will be notified where required by law</li>
-          </ul>
-
-          <h2>16. Changes to This Policy</h2>
-          <p>We may update this Privacy Policy from time to time. Significant changes will be communicated to users.</p>
-
-          <h2>17. Contact &amp; Grievance Redressal</h2>
-          <p>For any concerns, questions, or complaints:</p>
+          <h2>16. Contact Us</h2>
+          <p>If you have any questions about this privacy policy or about how we handle your data, please contact us:</p>
           <ul>
             <li>Email: <a href="mailto:admin@zengarden.co.in">admin@zengarden.co.in</a></li>
-          </ul>
-          <p>We aim to respond within a reasonable timeframe.</p>
-
-          <h2>18. Consent</h2>
-          <p>By using Zengarden, you:</p>
-          <ul>
-            <li>Agree to this Privacy Policy</li>
-            <li>Consent to the collection and use of your data as described</li>
+            <li>Organisation: Zengarden, Jaipur, Rajasthan, India</li>
           </ul>
 
-          <p class="pp-closing">Zengarden — Your Emotional Headquarters, Built on Trust.</p>
+          <p class="pp-closing">Zengarden · Privacy Policy v1.0<br />October 2026 · zengarden.co.in</p>
 
         </div>
       </div>
@@ -259,8 +370,64 @@ import Footer from '../components/Footer.astro';
     text-decoration: underline;
   }
 
+  /* Highlighted notes (who we are, what we don't collect, coming soon, please note) */
+  .pp-note {
+    background: var(--zg-light-bg);
+    border-left: 4px solid var(--zg-blue);
+    border-radius: var(--zg-radius-md);
+    padding: 20px 28px;
+    margin: 0 0 41px;
+  }
+
+  .pp-body .pp-note p {
+    margin: 0;
+  }
+
+  /* Tables */
+  .pp-table-wrap {
+    overflow-x: auto;
+    margin: 0 0 41px;
+    border: 1px solid var(--zg-border-light);
+    border-radius: var(--zg-radius-md);
+  }
+
+  .pp-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 1.125rem;
+    line-height: 1.6;
+  }
+
+  .pp-table th,
+  .pp-table td {
+    text-align: left;
+    vertical-align: top;
+    padding: 14px 20px;
+    border-bottom: 1px solid var(--zg-border-light);
+  }
+
+  .pp-table th {
+    background: var(--zg-light-bg);
+    color: var(--zg-muted);
+    font-size: 0.875rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .pp-table td:first-child {
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  .pp-table tbody tr:last-child td {
+    border-bottom: none;
+  }
+
   .pp-closing {
     margin-top: 41px !important;
+    color: var(--zg-muted);
+    text-align: center;
   }
 
   @media (max-width: 1200px) {
@@ -297,12 +464,32 @@ import Footer from '../components/Footer.astro';
     }
 
     .pp-body p,
-    .pp-body ul {
+    .pp-body ul,
+    .pp-note,
+    .pp-table-wrap {
       margin-bottom: 24px;
     }
 
     .pp-body li {
       line-height: 1.7;
+    }
+
+    .pp-note {
+      padding: 16px 18px;
+    }
+
+    .pp-table {
+      font-size: 0.9375rem;
+      min-width: 560px;
+    }
+
+    .pp-table th,
+    .pp-table td {
+      padding: 12px 14px;
+    }
+
+    .pp-table td:first-child {
+      white-space: normal;
     }
   }
 </style>
